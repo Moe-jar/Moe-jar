@@ -16,7 +16,7 @@
 
 <img align="right" width="320" alt="coding-night" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExaTEyd2szbW0wY2l6Y2Q0bHplbW15amg4cWo4d29jM3pnM3A3N2FyMSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/qgQUggAC3Pfv687qPC/giphy.gif" />
 
-Hi, I'm **Mohammad Qasem Jaradat**, a **Junior Full-Stack Developer** from **Irbid, Jordan**.
+Hi, I'm **Mohammad Qasem Jaradat**, a **Full-Stack Developer** from **Irbid, Jordan**.
 
 - 🖤 I enjoy building clean, modern, and practical software solutions  
 - ⚙️ Strong foundation in **C#**, **.NET**, **ASP.NET Core**, and **SQL Server**
