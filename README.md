@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&section=header&text=MOHAMMAD%20JARADAT&fontSize=52&fontColor=00F5FF&animation=fadeIn&fontAlignY=38&desc=Junior%20Full-Stack%20Developer%20•%20C%23%20%7C%20ASP.NET%20Core%20%7C%20SQL&descAlignY=58&descSize=17&color=0:05060A,40:0B1020,75:11162A,100:1A1F38" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&section=header&text=MOHAMMAD%20JARADAT&fontSize=52&fontColor=00F5FF&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20•%20C%23%20%7C%20ASP.NET%20Core%20%7C%20SQL&descAlignY=58&descSize=17&color=0:05060A,40:0B1020,75:11162A,100:1A1F38" />
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=2200&pause=700&color=00F5FF&center=true&vCenter=true&repeat=true&width=900&lines=Junior+Full-Stack+Developer+from+Jordan;Building+clean+and+maintainable+applications;C%23+%E2%80%A2+.NET+%E2%80%A2+SQL+%E2%80%A2+Web+APIs;Always+learning.+Always+improving." alt="Typing animation" />
 
